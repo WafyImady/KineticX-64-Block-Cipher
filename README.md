@@ -29,7 +29,9 @@ A custom block cipher inspired by DES, enhanced with SHA-256–based round keys 
 - Depends on secure key and IV handling
 
 📘 How to Run
-Clone the repository or copy the Python script. Run the script in your terminal. Enter your secret key and plaintext when prompted. View the generated cipher text and decrypted result.
+- Clone the repository or copy the Python script. 
+- Run the script in your terminal. 
+- Enter your secret key and plaintext when prompted. View the generated cipher text and decrypted result.
 
 📚 Educational Purpose
 This cipher is not intended for real-world security use. It serves as a conceptual and educational demonstration of:
